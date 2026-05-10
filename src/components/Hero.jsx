@@ -72,7 +72,7 @@ export default function Hero() {
 
           <div className="mt-10 flex flex-col gap-4 sm:flex-row">
             <a
-              className="btn-3d group relative overflow-hidden rounded-2xl bg-[#111816] px-7 py-3.5 text-center text-sm text-white transition"
+              className="btn-3d group relative overflow-hidden rounded-2xl bg-[#1e2d4d] px-7 py-3.5 text-center text-sm text-white transition"
               href="#contact"
             >
               <span className="absolute inset-0 bg-gradient-to-r from-[#128570] to-[#0fa88e] opacity-0 transition-opacity group-hover:opacity-100" />
@@ -108,8 +108,6 @@ export default function Hero() {
                 <span className="text-[11px] font-semibold text-[#111816]">09:41</span>
                 <div className="flex items-center gap-1">
                   <Signal className="h-3 w-3 text-[#111816]" />
-                  <Wifi className="h-3 w-3 text-[#111816]" />
-                  <Battery className="h-3 w-3 text-[#111816]" />
                 </div>
               </div>
 

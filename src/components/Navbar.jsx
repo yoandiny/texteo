@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react'
 import { Menu, X } from 'lucide-react'
+import logo from '../assets/logo.png'
 
 const links = [
   { label: 'Services', href: '#services' },
@@ -26,8 +27,8 @@ export default function Navbar() {
       }`}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 lg:px-10">
-        <a className="font-serif text-3xl tracking-tighter" href="#">
-          Text'eo
+        <a href="#">
+          <img src={logo} alt="Text'eo" className="h-14 w-auto" />
         </a>
 
         <div className="hidden items-center gap-10 text-sm md:flex">
