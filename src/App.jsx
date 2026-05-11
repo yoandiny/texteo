@@ -7,6 +7,7 @@ import Features from './components/Features'
 import HowItWorks from './components/HowItWorks'
 import Pricing from './components/Pricing'
 import Philosophy from './components/Philosophy'
+import Contact from './components/Contact'
 import Footer from './components/Footer'
 
 export default function App() {
@@ -20,6 +21,7 @@ export default function App() {
       <HowItWorks />
       <Pricing />
       <Philosophy />
+      <Contact />
       <Footer />
     </div>
   )
